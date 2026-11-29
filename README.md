@@ -189,6 +189,7 @@ repo to track dsa progress and consistency for 100 days .
 | [0058-length-of-last-word](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0058-length-of-last-word) |
 | [0126-word-ladder-ii](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0127-word-ladder) |
+| [0257-binary-tree-paths](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0257-binary-tree-paths) |
 | [0387-first-unique-character-in-a-string](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0387-first-unique-character-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0424-longest-repeating-character-replacement) |
 | [0678-valid-parenthesis-string](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0678-valid-parenthesis-string) |
@@ -384,6 +385,7 @@ repo to track dsa progress and consistency for 100 days .
 | [0100-same-tree](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0100-same-tree) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0116-populating-next-right-pointers-in-each-node) |
+| [0257-binary-tree-paths](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0257-binary-tree-paths) |
 | [0543-diameter-of-binary-tree](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0543-diameter-of-binary-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -394,6 +396,7 @@ repo to track dsa progress and consistency for 100 days .
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0200-number-of-islands](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0207-course-schedule) |
+| [0257-binary-tree-paths](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0257-binary-tree-paths) |
 | [0543-diameter-of-binary-tree](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0733-flood-fill) |
@@ -426,6 +429,7 @@ repo to track dsa progress and consistency for 100 days .
 | [0100-same-tree](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0100-same-tree) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0116-populating-next-right-pointers-in-each-node) |
+| [0257-binary-tree-paths](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0257-binary-tree-paths) |
 | [0543-diameter-of-binary-tree](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0543-diameter-of-binary-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## DP on Trees
@@ -504,6 +508,7 @@ repo to track dsa progress and consistency for 100 days .
 | ------- |
 | [0022-generate-parentheses](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0022-generate-parentheses) |
 | [0126-word-ladder-ii](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0126-word-ladder-ii) |
+| [0257-binary-tree-paths](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0257-binary-tree-paths) |
 | [1096-brace-expansion-ii](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/1096-brace-expansion-ii) |
 ## Dijkstra's Algorithm
 |  |
