@@ -116,6 +116,7 @@ repo to track dsa progress and consistency for 100 days .
 | [0042-trapping-rain-water](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0042-trapping-rain-water) |
 | [0085-maximal-rectangle](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0085-maximal-rectangle) |
 | [0094-binary-tree-inorder-traversal](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0094-binary-tree-inorder-traversal) |
+| [0155-min-stack](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0225-implement-stack-using-queues) |
 | [0234-palindrome-linked-list](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0496-next-greater-element-i) |
@@ -147,6 +148,7 @@ repo to track dsa progress and consistency for 100 days .
 ## Design
 |  |
 | ------- |
+| [0155-min-stack](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0225-implement-stack-using-queues) |
 | [0901-online-stock-span](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0901-online-stock-span) |
 ## Queue
