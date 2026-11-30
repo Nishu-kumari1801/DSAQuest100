@@ -2,16 +2,18 @@ class Solution {
 public:
     bool isValid(string s) {
         stack<char>st;
-        for(int i=0;i<s.length();i++){
-            if(s[i]=='('||s[i]=='{'||s[i]=='[') st.push(s[i]);
-            else{
+        for(char c:s){
+            if(c=='('||c=='{'||c=='[') st.push(c);
+            else {
                 if(st.size()==0) return false;
-                if((s[i]==')' && st.top()=='(')
-                   || (s[i]=='}' && st.top()=='{')
-                   ||(s[i]==']' && st.top()=='[')) st.pop();
-                else return false;
+                if((c==')' && st.top()=='(') ||
+                    (c=='}' && st.top()=='{') ||
+                    (c==']' && st.top()=='[')) st.pop();
+                else { //no match
+                    return false;
+                }
             }
         }
-        return st.empty();
+        return st.size()==0;
     }
 };
