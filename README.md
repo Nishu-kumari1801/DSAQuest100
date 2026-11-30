@@ -11,6 +11,7 @@ repo to track dsa progress and consistency for 100 days .
 | [0033-search-in-rotated-sorted-array](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0033-search-in-rotated-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0075-sort-colors) |
+| [0084-largest-rectangle-in-histogram](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0085-maximal-rectangle) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -114,6 +115,7 @@ repo to track dsa progress and consistency for 100 days .
 | [0020-valid-parentheses](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0042-trapping-rain-water) |
+| [0084-largest-rectangle-in-histogram](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0085-maximal-rectangle) |
 | [0094-binary-tree-inorder-traversal](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0094-binary-tree-inorder-traversal) |
 | [0155-min-stack](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0155-min-stack) |
@@ -138,6 +140,7 @@ repo to track dsa progress and consistency for 100 days .
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0042-trapping-rain-water) |
+| [0084-largest-rectangle-in-histogram](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0085-maximal-rectangle) |
 | [0496-next-greater-element-i](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0503-next-greater-element-ii) |
@@ -599,4 +602,8 @@ repo to track dsa progress and consistency for 100 days .
 |  |
 | ------- |
 | [0142-linked-list-cycle-ii](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0142-linked-list-cycle-ii) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0084-largest-rectangle-in-histogram) |
 <!---LeetCode Topics End-->
