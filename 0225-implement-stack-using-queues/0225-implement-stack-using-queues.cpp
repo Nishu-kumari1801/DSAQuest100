@@ -1,6 +1,5 @@
 class MyStack {
 public:
-
     queue<int>q1;
     queue<int>q2;
     MyStack() {
@@ -12,6 +11,7 @@ public:
             q2.push(q1.front());
             q1.pop();
         }
+
         q1.push(x);
 
         while(!q2.empty()){
@@ -24,12 +24,10 @@ public:
         int ans = q1.front();
         q1.pop();
         return ans;
-
     }
     
     int top() {
-       return q1.front();
-
+        return q1.front();
     }
     
     bool empty() {
