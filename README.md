@@ -85,6 +85,7 @@ repo to track dsa progress and consistency for 100 days .
 | [0234-palindrome-linked-list](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0349-intersection-of-two-arrays) |
+| [0567-permutation-in-string](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0567-permutation-in-string) |
 | [0844-backspace-string-compare](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0876-middle-of-the-linked-list) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -178,6 +179,7 @@ repo to track dsa progress and consistency for 100 days .
 | [0496-next-greater-element-i](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0496-next-greater-element-i) |
 | [0523-continuous-subarray-sum](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0525-contiguous-array) |
+| [0567-permutation-in-string](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0567-permutation-in-string) |
 | [0771-jewels-and-stones](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0771-jewels-and-stones) |
 | [0904-fruit-into-baskets](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0930-binary-subarrays-with-sum) |
@@ -206,6 +208,7 @@ repo to track dsa progress and consistency for 100 days .
 | [0257-binary-tree-paths](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0257-binary-tree-paths) |
 | [0387-first-unique-character-in-a-string](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0387-first-unique-character-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0424-longest-repeating-character-replacement) |
+| [0567-permutation-in-string](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0567-permutation-in-string) |
 | [0678-valid-parenthesis-string](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0678-valid-parenthesis-string) |
 | [0771-jewels-and-stones](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0771-jewels-and-stones) |
 | [0844-backspace-string-compare](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0844-backspace-string-compare) |
@@ -339,6 +342,7 @@ repo to track dsa progress and consistency for 100 days .
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0209-minimum-size-subarray-sum) |
 | [0424-longest-repeating-character-replacement](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0424-longest-repeating-character-replacement) |
+| [0567-permutation-in-string](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0567-permutation-in-string) |
 | [0643-maximum-average-subarray-i](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0643-maximum-average-subarray-i) |
 | [0904-fruit-into-baskets](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0930-binary-subarrays-with-sum) |
