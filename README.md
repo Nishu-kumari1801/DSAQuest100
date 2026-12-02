@@ -13,6 +13,7 @@ repo to track dsa progress and consistency for 100 days .
 | [0075-sort-colors](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0075-sort-colors) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0085-maximal-rectangle) |
+| [0088-merge-sorted-array](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0088-merge-sorted-array) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -75,6 +76,7 @@ repo to track dsa progress and consistency for 100 days .
 | [0011-container-with-most-water](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0011-container-with-most-water) |
 | [0042-trapping-rain-water](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0088-merge-sorted-array) |
 | [0142-linked-list-cycle-ii](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0160-intersection-of-two-linked-lists) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -269,6 +271,7 @@ repo to track dsa progress and consistency for 100 days .
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0088-merge-sorted-array) |
 | [0349-intersection-of-two-arrays](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0349-intersection-of-two-arrays) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0628-maximum-product-of-three-numbers) |
 | [1096-brace-expansion-ii](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/1096-brace-expansion-ii) |
