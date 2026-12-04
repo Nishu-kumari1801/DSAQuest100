@@ -401,6 +401,7 @@ repo to track dsa progress and consistency for 100 days .
 | [0206-reverse-linked-list](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0234-palindrome-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0328-odd-even-linked-list) |
+| [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0876-middle-of-the-linked-list) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/1721-swapping-nodes-in-a-linked-list) |
 ## Pigeonhole Principle
@@ -432,6 +433,7 @@ repo to track dsa progress and consistency for 100 days .
 | [0200-number-of-islands](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0207-course-schedule) |
 | [0257-binary-tree-paths](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0257-binary-tree-paths) |
+| [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0543-diameter-of-binary-tree](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0547-number-of-provinces) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0662-maximum-width-of-binary-tree) |
@@ -645,4 +647,8 @@ repo to track dsa progress and consistency for 100 days .
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/1201-ugly-number-iii) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 <!---LeetCode Topics End-->
