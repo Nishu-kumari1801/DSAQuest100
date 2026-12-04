@@ -11,25 +11,29 @@
 class Solution {
 public:
     ListNode* reverseKGroup(ListNode* head, int k) {
-        ListNode * temp = head ;
-        vector<int>arr;
-        while(temp){
-            arr.push_back(temp->val);
-            temp=temp->next;
-        }
-        for(int i=0;i+k<=arr.size();i+=k){
-            int left = i;
-            int right = i+k-1;
-            while(left<right){
-                swap(arr[left++],arr[right--]);
-            }
-        }
-        temp=head;
-        for(int i=0;i<arr.size();i++){
-            temp->val=arr[i];
-            temp=temp->next;
+        ListNode * temp = head;
 
+        // count if k group of element exists or not
+        int cnt =0;
+        while(cnt<k){
+            if(temp==NULL) return head;
+            temp = temp -> next;
+            cnt++;
         }
-        return head;
+
+        //recursively call for rest of ll
+        ListNode * prev = reverseKGroup(temp,k);
+
+        //reverse the current k group;
+        temp = head;
+        cnt =0;
+        while(cnt<k){
+            ListNode * next = temp->next;
+            temp->next = prev;
+            prev = temp;
+            temp = next;
+            cnt++;
+        }
+        return prev;
     }
 };
