@@ -174,6 +174,7 @@ repo to track dsa progress and consistency for 100 days .
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0126-word-ladder-ii](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0127-word-ladder) |
+| [0138-copy-list-with-random-pointer](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0138-copy-list-with-random-pointer) |
 | [0141-linked-list-cycle](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0160-intersection-of-two-linked-lists) |
@@ -393,6 +394,7 @@ repo to track dsa progress and consistency for 100 days .
 | [0024-swap-nodes-in-pairs](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0024-swap-nodes-in-pairs) |
 | [0025-reverse-nodes-in-k-group](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0025-reverse-nodes-in-k-group) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0116-populating-next-right-pointers-in-each-node) |
+| [0138-copy-list-with-random-pointer](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0138-copy-list-with-random-pointer) |
 | [0141-linked-list-cycle](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0160-intersection-of-two-linked-lists) |
