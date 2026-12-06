@@ -12,6 +12,7 @@ repo to track dsa progress and consistency for 100 days .
 | [0033-search-in-rotated-sorted-array](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0033-search-in-rotated-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0046-permutations) |
+| [0051-n-queens](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0051-n-queens) |
 | [0075-sort-colors](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0075-sort-colors) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0085-maximal-rectangle) |
@@ -555,6 +556,7 @@ repo to track dsa progress and consistency for 100 days .
 | ------- |
 | [0022-generate-parentheses](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0022-generate-parentheses) |
 | [0046-permutations](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0046-permutations) |
+| [0051-n-queens](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0051-n-queens) |
 | [0090-subsets-ii](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0090-subsets-ii) |
 | [0126-word-ladder-ii](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0126-word-ladder-ii) |
 | [0257-binary-tree-paths](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0257-binary-tree-paths) |
@@ -660,4 +662,8 @@ repo to track dsa progress and consistency for 100 days .
 |  |
 | ------- |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
