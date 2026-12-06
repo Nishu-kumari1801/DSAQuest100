@@ -15,6 +15,7 @@ repo to track dsa progress and consistency for 100 days .
 | [0084-largest-rectangle-in-histogram](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0085-maximal-rectangle) |
 | [0088-merge-sorted-array](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0088-merge-sorted-array) |
+| [0090-subsets-ii](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0090-subsets-ii) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -274,6 +275,7 @@ repo to track dsa progress and consistency for 100 days .
 ## Bit Manipulation
 |  |
 | ------- |
+| [0090-subsets-ii](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0090-subsets-ii) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/3514-number-of-unique-xor-triplets-ii) |
 ## Enumeration
@@ -551,6 +553,7 @@ repo to track dsa progress and consistency for 100 days .
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0022-generate-parentheses) |
+| [0090-subsets-ii](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0090-subsets-ii) |
 | [0126-word-ladder-ii](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0126-word-ladder-ii) |
 | [0257-binary-tree-paths](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0257-binary-tree-paths) |
 | [1096-brace-expansion-ii](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/1096-brace-expansion-ii) |
