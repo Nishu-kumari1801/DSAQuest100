@@ -11,6 +11,7 @@ repo to track dsa progress and consistency for 100 days .
 | [0031-next-permutation](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0031-next-permutation) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0033-search-in-rotated-sorted-array) |
 | [0037-sudoku-solver](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0037-sudoku-solver) |
+| [0039-combination-sum](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0039-combination-sum) |
 | [0042-trapping-rain-water](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0051-n-queens) |
@@ -561,6 +562,7 @@ repo to track dsa progress and consistency for 100 days .
 | ------- |
 | [0022-generate-parentheses](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0022-generate-parentheses) |
 | [0037-sudoku-solver](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0037-sudoku-solver) |
+| [0039-combination-sum](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0051-n-queens) |
 | [0090-subsets-ii](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0090-subsets-ii) |
