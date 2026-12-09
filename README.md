@@ -110,6 +110,7 @@ repo to track dsa progress and consistency for 100 days .
 | [0070-climbing-stairs](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0070-climbing-stairs) |
 | [0085-maximal-rectangle](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0085-maximal-rectangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0131-palindrome-partitioning](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0131-palindrome-partitioning) |
 | [0198-house-robber](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0198-house-robber) |
 | [0486-predict-the-winner](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0509-fibonacci-number) |
@@ -218,6 +219,7 @@ repo to track dsa progress and consistency for 100 days .
 | [0058-length-of-last-word](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0058-length-of-last-word) |
 | [0126-word-ladder-ii](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0127-word-ladder) |
+| [0131-palindrome-partitioning](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0131-palindrome-partitioning) |
 | [0151-reverse-words-in-a-string](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0151-reverse-words-in-a-string) |
 | [0257-binary-tree-paths](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0257-binary-tree-paths) |
 | [0387-first-unique-character-in-a-string](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0387-first-unique-character-in-a-string) |
@@ -567,6 +569,7 @@ repo to track dsa progress and consistency for 100 days .
 | [0051-n-queens](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0051-n-queens) |
 | [0090-subsets-ii](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0090-subsets-ii) |
 | [0126-word-ladder-ii](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0126-word-ladder-ii) |
+| [0131-palindrome-partitioning](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0131-palindrome-partitioning) |
 | [0257-binary-tree-paths](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0257-binary-tree-paths) |
 | [1096-brace-expansion-ii](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/1096-brace-expansion-ii) |
 ## Dijkstra's Algorithm
