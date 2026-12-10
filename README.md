@@ -61,6 +61,7 @@ repo to track dsa progress and consistency for 100 days .
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [2596-check-knight-tour-configuration](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/2596-check-knight-tour-configuration) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
@@ -457,6 +458,7 @@ repo to track dsa progress and consistency for 100 days .
 | [0802-find-eventual-safe-states](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0802-find-eventual-safe-states) |
 | [1631-path-with-minimum-effort](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/1631-path-with-minimum-effort) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
+| [2596-check-knight-tour-configuration](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/2596-check-knight-tour-configuration) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Breadth-First Search
 |  |
@@ -476,6 +478,7 @@ repo to track dsa progress and consistency for 100 days .
 | [0994-rotting-oranges](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0994-rotting-oranges) |
 | [1096-brace-expansion-ii](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/1096-brace-expansion-ii) |
 | [1631-path-with-minimum-effort](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/1631-path-with-minimum-effort) |
+| [2596-check-knight-tour-configuration](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/2596-check-knight-tour-configuration) |
 ## Binary Tree
 |  |
 | ------- |
@@ -529,6 +532,7 @@ repo to track dsa progress and consistency for 100 days .
 | [0994-rotting-oranges](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0994-rotting-oranges) |
 | [1631-path-with-minimum-effort](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/1631-path-with-minimum-effort) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
+| [2596-check-knight-tour-configuration](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/2596-check-knight-tour-configuration) |
 ## Graph Coloring
 |  |
 | ------- |
@@ -585,6 +589,7 @@ repo to track dsa progress and consistency for 100 days .
 |  |
 | ------- |
 | [0844-backspace-string-compare](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0844-backspace-string-compare) |
+| [2596-check-knight-tour-configuration](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/2596-check-knight-tour-configuration) |
 | [3360-stone-removal-game](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/3498-reverse-degree-of-a-string) |
 ## Geometry
