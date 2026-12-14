@@ -1,25 +1,16 @@
 class Solution {
 public:
-    void dfs(int row,int col,int n,int m,vector<vector<int>>&image,vector<vector<bool>>&vis,int newColor,int oldColor){
-        vis[row][col]=true;
-        image[row][col]=newColor;
-        if(row-1 >= 0 && !vis[row-1][col] && image[row-1][col]==oldColor)
-           dfs(row-1,col,n,m,image,vis,newColor,oldColor);
-
-        if(row+1 <n && !vis[row+1][col] && image[row+1][col]==oldColor)
-           dfs(row+1,col,n,m,image,vis,newColor,oldColor);
-
-           if(col-1 >= 0 && !vis[row][col-1] && image[row][col-1]==oldColor)
-           dfs(row,col-1,n,m,image,vis,newColor,oldColor);
-
-           if(col+1 <m && !vis[row][col+1] && image[row][col+1]==oldColor)
-           dfs(row,col+1,n,m,image,vis,newColor,oldColor);
+    void dfs(vector<vector<int>>&image , int i , int j , int newColor , int orgColor){
+        if(i<0 || j<0 || i>= image.size() || j >= image[0].size() ||
+           image[i][j] == newColor || image[i][j] != orgColor) return;
+        image[i][j] = newColor;
+        dfs(image, i-1,j,newColor,orgColor); //top
+        dfs(image, i,j+1,newColor,orgColor); //right
+        dfs(image, i+1,j,newColor,orgColor); //bottom
+        dfs(image, i,j-1,newColor,orgColor); //left
     }
-    vector<vector<int>> floodFill(vector<vector<int>>& image, int sr, int sc, int newColor) {
-        int n=image.size();
-        int m=image[0].size();
-        vector<vector<bool>> vis(n,vector<bool>(m,false));
-        dfs(sr,sc,n,m,image,vis,newColor,image[sr][sc]);
+    vector<vector<int>> floodFill(vector<vector<int>>& image, int sr, int sc, int color) {
+        dfs(image,sr,sc,color,image[sr][sc]);
         return image;
     }
 };
