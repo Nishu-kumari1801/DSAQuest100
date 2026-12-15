@@ -29,6 +29,7 @@ repo to track dsa progress and consistency for 100 days .
 | [0200-number-of-islands](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0238-product-of-array-except-self) |
+| [0240-search-a-2d-matrix-ii](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0240-search-a-2d-matrix-ii) |
 | [0283-move-zeroes](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0349-intersection-of-two-arrays) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -356,6 +357,7 @@ repo to track dsa progress and consistency for 100 days .
 | [0074-search-a-2d-matrix](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0074-search-a-2d-matrix) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0209-minimum-size-subarray-sum) |
+| [0240-search-a-2d-matrix-ii](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0240-search-a-2d-matrix-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0349-intersection-of-two-arrays) |
 | [0875-koko-eating-bananas](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0875-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/1004-max-consecutive-ones-iii) |
@@ -511,6 +513,7 @@ repo to track dsa progress and consistency for 100 days .
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0004-median-of-two-sorted-arrays) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0240-search-a-2d-matrix-ii](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0240-search-a-2d-matrix-ii) |
 ## Union-Find
 |  |
 | ------- |
@@ -541,6 +544,7 @@ repo to track dsa progress and consistency for 100 days .
 | [0074-search-a-2d-matrix](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0074-search-a-2d-matrix) |
 | [0085-maximal-rectangle](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0085-maximal-rectangle) |
 | [0200-number-of-islands](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0200-number-of-islands) |
+| [0240-search-a-2d-matrix-ii](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0240-search-a-2d-matrix-ii) |
 | [0733-flood-fill](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0733-flood-fill) |
 | [0835-image-overlap](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0835-image-overlap) |
 | [0994-rotting-oranges](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0994-rotting-oranges) |
