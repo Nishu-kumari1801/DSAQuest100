@@ -28,6 +28,7 @@ repo to track dsa progress and consistency for 100 days .
 | [0198-house-robber](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0209-minimum-size-subarray-sum) |
+| [0213-house-robber-ii](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0213-house-robber-ii) |
 | [0238-product-of-array-except-self](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0238-product-of-array-except-self) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0240-search-a-2d-matrix-ii) |
 | [0283-move-zeroes](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0283-move-zeroes) |
@@ -118,6 +119,7 @@ repo to track dsa progress and consistency for 100 days .
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0131-palindrome-partitioning](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0131-palindrome-partitioning) |
 | [0198-house-robber](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0198-house-robber) |
+| [0213-house-robber-ii](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0213-house-robber-ii) |
 | [0486-predict-the-winner](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0509-fibonacci-number) |
 | [0678-valid-parenthesis-string](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0678-valid-parenthesis-string) |
