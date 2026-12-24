@@ -274,6 +274,7 @@ repo to track dsa progress and consistency for 100 days .
 | [0002-add-two-numbers](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0002-add-two-numbers) |
 | [0069-sqrtx](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0070-climbing-stairs) |
+| [0319-bulb-switcher](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0486-predict-the-winner](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0509-fibonacci-number) |
@@ -715,4 +716,8 @@ repo to track dsa progress and consistency for 100 days .
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0037-sudoku-solver) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
