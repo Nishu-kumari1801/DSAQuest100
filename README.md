@@ -83,6 +83,7 @@ repo to track dsa progress and consistency for 100 days .
 | [3718-smallest-missing-multiple-of-k](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3842-toggle-light-bulbs](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/3842-toggle-light-bulbs) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Two Pointers
@@ -223,6 +224,7 @@ repo to track dsa progress and consistency for 100 days .
 | [3483-unique-3-digit-even-numbers](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/3483-unique-3-digit-even-numbers) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/3718-smallest-missing-multiple-of-k) |
+| [3842-toggle-light-bulbs](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -324,6 +326,7 @@ repo to track dsa progress and consistency for 100 days .
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3536-maximum-product-of-two-digits](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/3536-maximum-product-of-two-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3842-toggle-light-bulbs](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/3842-toggle-light-bulbs) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Heap (Priority Queue)
 |  |
@@ -619,6 +622,7 @@ repo to track dsa progress and consistency for 100 days .
 | [2596-check-knight-tour-configuration](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/2596-check-knight-tour-configuration) |
 | [3360-stone-removal-game](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/3498-reverse-degree-of-a-string) |
+| [3842-toggle-light-bulbs](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/3842-toggle-light-bulbs) |
 ## Geometry
 |  |
 | ------- |
