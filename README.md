@@ -86,6 +86,7 @@ repo to track dsa progress and consistency for 100 days .
 | [3842-toggle-light-bulbs](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/3842-toggle-light-bulbs) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Two Pointers
 |  |
 | ------- |
@@ -412,6 +413,7 @@ repo to track dsa progress and consistency for 100 days .
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [2256-minimum-average-difference](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/2256-minimum-average-difference) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/3364-minimum-positive-sum-subarray) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Combinatorics
 |  |
 | ------- |
