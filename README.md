@@ -79,6 +79,7 @@ repo to track dsa progress and consistency for 100 days .
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/3514-number-of-unique-xor-triplets-ii) |
 | [3524-find-x-value-of-array-i](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/3524-find-x-value-of-array-i) |
 | [3525-find-x-value-of-array-ii](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/3525-find-x-value-of-array-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/3727-maximum-alternating-sum-of-squares) |
@@ -138,6 +139,7 @@ repo to track dsa progress and consistency for 100 days .
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3524-find-x-value-of-array-i](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/3524-find-x-value-of-array-i) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Stack
 |  |
 | ------- |
@@ -305,6 +307,7 @@ repo to track dsa progress and consistency for 100 days .
 | [0090-subsets-ii](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0090-subsets-ii) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/3514-number-of-unique-xor-triplets-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Enumeration
 |  |
 | ------- |
@@ -549,6 +552,7 @@ repo to track dsa progress and consistency for 100 days .
 | [0785-is-graph-bipartite](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0802-find-eventual-safe-states) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Matrix
 |  |
@@ -578,6 +582,7 @@ repo to track dsa progress and consistency for 100 days .
 | [0207-course-schedule](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0210-course-schedule-ii) |
 | [0802-find-eventual-safe-states](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0802-find-eventual-safe-states) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Kosaraju's Algorithm
 |  |
 | ------- |
@@ -726,4 +731,8 @@ repo to track dsa progress and consistency for 100 days .
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0319-bulb-switcher) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
