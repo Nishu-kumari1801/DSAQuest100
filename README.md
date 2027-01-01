@@ -373,6 +373,7 @@ repo to track dsa progress and consistency for 100 days .
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0209-minimum-size-subarray-sum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0240-search-a-2d-matrix-ii) |
+| [0278-first-bad-version](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0349-intersection-of-two-arrays) |
 | [0875-koko-eating-bananas](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0875-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/1004-max-consecutive-ones-iii) |
@@ -736,4 +737,8 @@ repo to track dsa progress and consistency for 100 days .
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Nishu-kumari1801/DSAQuest100/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
